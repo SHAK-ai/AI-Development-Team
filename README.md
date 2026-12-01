@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Development Team Agent
 
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
@@ -183,3 +184,6 @@ npm run lint && npm run typecheck && npm run build && npm test
 - **One shared API key, no user accounts.** Anyone who can reach the frontend can use the API.
 - There is no endpoint to list runs. The browser remembers its own, and you can open any run by ID.
 - Free model tiers can hit rate limits; the client retries up to 6 times.
+=======
+# AI-Development-Team
+>>>>>>> 64ac1475fd2722ce87ba2e5e7475d46992939c85
