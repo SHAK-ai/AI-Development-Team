@@ -3,7 +3,7 @@
 
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
 
-![FRONTEND OF THE AGENT]("AI-Development-Team/images/portfolio.png")
+![FRONTEND OF THE AGENT]("images/portfolio.png")
 
 ## Live Links
 
